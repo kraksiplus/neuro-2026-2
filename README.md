@@ -32,10 +32,11 @@ La hoja de estilo completa está en `_build/ESTILO.md`.
 ## Fuentes
 
 - Purves, *Neurociencia*, edición en español: caps. 3, 4, 22 y 23.
-- Kandel et al., *Principles of Neural Science*, 6.ª ed.: caps. 8 a 10 y 45, para las figuras de membrana, potencial de acción y desarrollo.
+- Kandel et al., *Principles of Neural Science*, 6.ª ed.: caps. 8 a 14, 45, 46, 63 y 64, para las figuras de membrana, sinapsis, desarrollo y neurodegeneración.
 - Langman, *Medical Embryology*, 15.ª ed.: gastrulación, neurulación y cierre del tubo.
 - Zeise (ed.), *Neurociencia para la psicología y otras áreas*: caps. 2, 4 y 7.
-- Apuntes de clase de Neurociencias Aplicadas a la Medicina (56 páginas).
+- Apuntes de clase de Neurociencias Aplicadas a la Medicina (56 páginas) y clase invertida del certamen.
+- Dibujos de Santiago Ramón y Cajal, dominio público, para la guía 08.
 - Gross, *Joseph Altman and adult neurogenesis*; Kelly et al., *Sci. Adv.* 2026.
 - Viñetas clínicas de Kandel, *Principles of Neural Science*.
 

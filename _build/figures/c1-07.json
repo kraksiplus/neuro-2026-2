@@ -1,0 +1,74 @@
+{
+ "figures": [
+  {
+   "number": "1",
+   "image": "07-alzheimer-kandel.jpg",
+   "section": "Alzheimer: amiloide fuera, tau dentro",
+   "after_text": "La enfermedad de Alzheimer se reconoce por una tríada anatomopatológica",
+   "caption": "Placas y ovillos. A la izquierda, el esquema de una neurona cortical con la placa de amiloide fuera y los ovillos neurofibrilares dentro; al centro y a la derecha, la corteza de un cerebro con Alzheimer con placas y neuronas con ovillos de tau hiperfosforilada.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 64-9.",
+   "width": 1800,
+   "height": 809
+  },
+  {
+   "number": "2",
+   "image": "07-lewy-kandel.jpg",
+   "section": "Cuerpos de Lewy: el perfil invertido",
+   "after_text": "La demencia por cuerpos de Lewy se distingue del Alzheimer",
+   "caption": "Neuropatología comparada. (A) Neurona normal y neurona con las dendritas en telescopaje de la enfermedad de Huntington. (B) Sustancia negra normal y con despigmentación, con un cuerpo de Lewy clásico en la enfermedad de Parkinson, la misma inclusión de α-sinucleína que define la demencia por cuerpos de Lewy. (C y D) Ataxias espinocerebelosas. Los rótulos están en inglés, como en el original.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 63-4.",
+   "width": 1800,
+   "height": 1232
+  },
+  {
+   "number": "3",
+   "image": "07-huntington-kandel.jpg",
+   "section": "Huntington: la repetición que se hereda",
+   "after_text": "La enfermedad de Huntington es un trastorno neurodegenerativo progresivo",
+   "caption": "Edad de inicio frente a longitud de la repetición CAG en las ataxias espinocerebelosas y en la enfermedad de Huntington: a mayor repetición, inicio más temprano, con solapamiento entre familias. La relación es general y no una regla individual.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 63-1.",
+   "width": 1680,
+   "height": 1069
+  },
+  {
+   "number": "4",
+   "image": "07-prion-conversion-clase.jpg",
+   "section": "Prion-like y la proteína priónica",
+   "after_text": "El concepto prion-like nombra una forma de propagación",
+   "caption": "Conversión de la proteína priónica: la PrP celular, rica en hélices α, se repliega en la forma patógena, enriquecida en lámina β, que actúa como molde sobre las moléculas normales.",
+   "source": "Adaptado de National Institutes of Health 3D (2023), lámina de la clase invertida C1.",
+   "width": 1800,
+   "height": 1150
+  },
+  {
+   "number": "5",
+   "image": "07-prion-cepas-clase.jpg",
+   "section": "Formas de ECJ y clínica",
+   "after_text": "La ECJ no es una sola enfermedad",
+   "caption": "Conformaciones y cepas: la misma proteína puede plegarse de varias maneras estables, y cada conformación produce fibrillas con distinta estructura y un fenotipo clínico distinto.",
+   "source": "Adaptado de Collinge (2016), lámina de la clase invertida C1.",
+   "width": 1800,
+   "height": 590
+  },
+  {
+   "number": "6",
+   "image": "07-prion-codon129-clase.jpg",
+   "section": "E200K, codón 129 y la anomalía chilena",
+   "after_text": "La mutación E200K es una alteración puntual del gen PRNP",
+   "caption": "Patrón neuropatológico según el genotipo del codón 129: MM1, MM2, MV1 y MV2 en la corteza y en el cerebelo, con placas de kuru y cambio espongiforme. El genotipo y la cepa explican por qué la misma enfermedad se ve distinto.",
+   "source": "Adaptado de Appleby et al. (2026), lámina de la clase invertida C1.",
+   "width": 1800,
+   "height": 1260
+  },
+  {
+   "number": "7",
+   "image": "07-ecj-chile-clase.jpg",
+   "section": "E200K, codón 129 y la anomalía chilena",
+   "after_text": "La clínica de E200K comienza en la quinta o sexta década",
+   "caption": "Diagnósticos de ECJ por año y sexo en Chile, 2007 a 2024: la serie muestra el aumento de casos notificados y la diferencia entre sexos que sostiene la vigilancia nacional.",
+   "source": "Adaptado de Avendaño Frugone et al. (2025), lámina de la clase invertida C1.",
+   "width": 1800,
+   "height": 750
+  }
+ ]
+}

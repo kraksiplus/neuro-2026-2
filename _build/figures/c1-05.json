@@ -2,6 +2,56 @@
  "figures": [
   {
    "number": "1",
+   "image": "05-sinapsis-electrica-quimica-kandel.jpg",
+   "section": "Dos modos de contacto",
+   "after_text": "Las células del sistema nervioso están separadas por membranas",
+   "caption": "Dos caminos para la corriente: en la sinapsis eléctrica el paso es directo por uniones comunicantes y bidireccional; en la química el terminal libera transmisor y la corriente entra por receptores del lado postsináptico, con retardo y una sola dirección.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 11-1.",
+   "width": 1800,
+   "height": 552
+  },
+  {
+   "number": "2",
+   "image": "05-transmision-quimica-kandel.jpg",
+   "section": "Qué convierte una molécula en transmisor",
+   "after_text": "En informática, un transmisor es un dispositivo que crea una señal",
+   "caption": "Transmisión química paso a paso: el potencial de acción llega al terminal, abre canales de calcio, las vesículas se fusionan y liberan transmisor, y los receptores postsinápticos abren canales iónicos que generan el potencial postsináptico excitatorio. El retardo sináptico queda a la vista en los registros.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 11-8.",
+   "width": 1800,
+   "height": 742
+  },
+  {
+   "number": "3",
+   "image": "05-receptores-glutamato-kandel.jpg",
+   "section": "Glutamato: el eje excitatorio",
+   "after_text": "El glutamato es, quizá, el transmisor más importante del cerebro",
+   "caption": "Familias de receptores ionotrópicos: los canales de ACh, GABA y glicina comparten el diseño de cinco subunidades; los de glutamato (AMPA, kainato y NMDA) usan tres familias de subunidades; los de ATP (P2X) tienen otra arquitectura. La forma sigue a la función: cada familia tiene su permeabilidad y su cinética.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 13-4.",
+   "width": 1800,
+   "height": 1339
+  },
+  {
+   "number": "4",
+   "image": "05-nmda-kandel.jpg",
+   "section": "La puerta AND y la memoria sináptica",
+   "after_text": "La hipótesis de Hebb, publicada en 1949",
+   "caption": "La puerta AND del NMDA: a voltaje de reposo el bloqueo por magnesio deja pasar solo corrientes breves; al despolarizar, el bloqueo se libera y el canal conduce de forma sostenida. La coincidencia de glutamato y despolarización es lo que abre el canal.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 13-8.",
+   "width": 1800,
+   "height": 771
+  },
+  {
+   "number": "5",
+   "image": "05-neurotransmisores-apuntes.jpg",
+   "section": "Monoaminas y acetilcolina",
+   "after_text": "La síntesis de las monoaminas ocurre en el sitio presináptico",
+   "caption": "Transmisores y sus funciones: acetilcolina, dopamina, serotonina, noradrenalina, GABA y glutamato, con la función principal y el ejemplo de falla asociada a cada uno.",
+   "source": "Apuntes de clase, figura 11.",
+   "width": 638,
+   "height": 479
+  },
+  {
+   "number": "6",
    "image": "05-dsc-figura1.jpg",
    "section": "El tronco dendrítico no es un cable",
    "caption": "Constricciones nanométricas del tronco dendrítico en células granulares del giro dentado. Las tres técnicas independientes (microscopía de expansión, STED y microscopía electrónica) muestran el mismo rasgo: el diámetro cae a 0,26 a 0,46 µm y luego se recupera, con largos de 1,4 a 2,8 µm. Los paneles D a G sitúan las constricciones en la porción distal del árbol dendrítico.",

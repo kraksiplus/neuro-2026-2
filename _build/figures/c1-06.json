@@ -2,6 +2,26 @@
  "figures": [
   {
    "number": "1",
+   "image": "06-cambio-cerebral-apuntes.jpg",
+   "section": "El cerebro que envejece y el agua que ocupa el espacio libre",
+   "after_text": "El envejecimiento normativo combina varios procesos de pérdida lenta",
+   "caption": "Crecimiento rápido y declive suave: el volumen de sustancia gris cortical y de sustancia blanca sube hasta la primera infancia y luego desciende, mientras los ventrículos se dilatan de forma casi lineal con la edad. Las cavidades se ven llenas de líquido cefalorraquídeo y la separación entre edades no es proporcional.",
+   "source": "Apuntes de clase, figura 14; adaptado de Bethlehem et al., <em>Nature</em>, 2022.",
+   "width": 792,
+   "height": 750
+  },
+  {
+   "number": "2",
+   "image": "06-integracion-neurona-apuntes.jpg",
+   "section": "La zona subgranular y el nicho que decide",
+   "after_text": "La zona subgranular del giro dentado es uno de los principales nichos neurogénicos",
+   "caption": "Integración de la neurona nueva en el circuito del hipocampo: la célula nace en el giro dentado, extiende su dendrita hacia la capa molecular y su axón hacia CA3, y a las pocas semanas recibe aferencias y establece sinapsis.",
+   "source": "Apuntes de clase, figura 56.",
+   "width": 648,
+   "height": 596
+  },
+  {
+   "number": "3",
    "image": "06-fig58.jpg",
    "section": "La zona subgranular y el nicho que decide",
    "caption": "Línea de tiempo de la neurogénesis adulta: desde la célula madre neural hasta la neurona madura que se integra en CA3, con las etapas de proliferación (hasta 3 días), diferenciación (3 días a 2 semanas) y supervivencia y maduración (2 semanas a más de 4).",
@@ -10,7 +30,7 @@
    "height": 768
   },
   {
-   "number": "2",
+   "number": "4",
    "image": "06-fig52.jpg",
    "section": "La zona subgranular y el nicho que decide",
    "caption": "Nicho neurovascular de la zona subgranular: las células madre neurales están en contacto con capilares, células endoteliales y pericitos, que aportan señales paracrinas, un andamiaje físico para la migración y el interruptor molecular que decide si la célula se mantiene en G0, se activa o se diferencia.",
@@ -19,7 +39,7 @@
    "height": 424
   },
   {
-   "number": "3",
+   "number": "5",
    "image": "06-fig57.jpg",
    "section": "Ejercicio, estrés, antidepresivos y microbiota",
    "caption": "Inmunofluorescencia para BrdU en el giro dentado: el grupo con acceso voluntario a la rueda muestra más células marcadas que el control, y el efecto aparece con cualquier dosis de BrdU.",

@@ -2,6 +2,66 @@
  "figures": [
   {
    "number": "1",
+   "image": "03-organizador-kandel.jpg",
+   "section": "El organizador y los morfógenos que dibujan los ejes",
+   "after_text": "Antes de que existan neuronas, el ectodermo debe recibir permiso",
+   "caption": "El organizador de Spemann y Mangold: el trasplante del labio dorsal del blastoporo a un embrión huésped induce un segundo eje neural, una segunda notocorda y un renacuajo bicéfalo. La identidad neural depende de señales del entorno y no del destino intrínseco de la célula.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 45-2.",
+   "width": 1431,
+   "height": 1800
+  },
+  {
+   "number": "2",
+   "image": "03-morfogenos-kandel.jpg",
+   "section": "El organizador y los morfógenos que dibujan los ejes",
+   "after_text": "La prueba molecular llegó en la década de 1990",
+   "caption": "Centros de señalización locales del tubo neural: el organizador ístmico, en el límite entre mesencéfalo y rombencéfalo, junto con la cresta neural anterior, el techo, la notocorda y el piso. Cada centro secreta su morfógeno y entre todos dibujan los ejes del encéfalo.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 45-6.",
+   "width": 1800,
+   "height": 1258
+  },
+  {
+   "number": "3",
+   "image": "03-fabrica-ventricular-kandel.jpg",
+   "section": "La fábrica ventricular",
+   "after_text": "El cerebro humano contiene del orden de 86.000 millones de neuronas",
+   "caption": "Modos de división de las células progenitoras: la división simétrica amplía el pool y la asimétrica da una progenitora y una neurona o un oligodendrocito. Abajo, los árboles de linaje reconstruidos por registro en cultivo.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 46-1.",
+   "width": 1800,
+   "height": 1387
+  },
+  {
+   "number": "4",
+   "image": "03-delta-notch-kandel.jpg",
+   "section": "Delta-Notch: la decisión de dejar de ser célula madre",
+   "after_text": "Una célula madre no decide su destino consultando un plano general",
+   "caption": "Delta-Notch entre células vecinas: el ligando Delta de una célula activa Notch en la contigua y la señal se resuelve por competencia local, de modo que una se diferencia como neurona y su vecina queda como progenitora.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 46-3.",
+   "width": 1344,
+   "height": 1800
+  },
+  {
+   "number": "5",
+   "image": "03-fecha-nacimiento-kandel.jpg",
+   "section": "La fecha de nacimiento y el orden de las capas",
+   "after_text": "Una neurona posmitótica conserva para siempre la memoria de su última división",
+   "caption": "La fecha de nacimiento ordena las capas. Arriba, la línea de tiempo de la neurogénesis cortical; al medio, el patrón de dentro hacia afuera, con las neuronas más antiguas en las capas profundas; abajo, la comparación entre corteza normal, reeler y doblecortina, donde la laminación se invierte o se desorganiza.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 46-5.",
+   "width": 1058,
+   "height": 1800
+  },
+  {
+   "number": "6",
+   "image": "03-migracion-radial-kandel.jpg",
+   "section": "Migración radial y tangencial",
+   "after_text": "La ubicación final de una neurona es tan importante como su identidad",
+   "caption": "Migración radial sobre la glía. La neurona posmitótica asciende a lo largo de la prolongación de una célula glial radial, que va desde la zona ventricular hasta la superficie pial, y se detiene cuando alcanza su capa.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 46-6.",
+   "width": 1800,
+   "height": 1490
+  },
+  {
+   "number": "7",
    "image": "03-malformaciones-corticales.jpg",
    "section": "La corteza: capas, surcos y malformaciones",
    "caption": "Malformaciones corticales del desarrollo, comparadas con el control: lisencefalia en empedrado, heterotopía periventricular nodular, heterotopía en banda subcortical, lisencefalia por agiria, microcefalia congénita y microcefalia con lisencefalia. Para cada una se muestra la resonancia, el esquema del manto cortical, los genes implicados y el mecanismo general.",

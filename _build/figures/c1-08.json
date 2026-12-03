@@ -1,0 +1,24 @@
+{
+ "figures": [
+  {
+   "number": "1",
+   "image": "08-cajal-purkinje.jpg",
+   "section": "La neurona entra en la teoría celular",
+   "after_text": "La doctrina neuronal no solo describía células",
+   "caption": "Neurona de Purkinje del cerebelo humano dibujada por Cajal hacia 1900: un soma, un árbol dendrítico y un axón único. La célula completa, aislada y con todas sus prolongaciones, es el argumento gráfico de la doctrina neuronal.",
+   "source": "Santiago Ramón y Cajal, dominio público, Wikimedia Commons.",
+   "width": 720,
+   "height": 1024
+  },
+  {
+   "number": "2",
+   "image": "08-cajal-retina.jpg",
+   "section": "La polarización dinámica",
+   "after_text": "La ley de polarización dinámica se formula en 1891",
+   "caption": "Esquema de la retina de mamífero (1901): fotorreceptores, células bipolares y células ganglionares ordenados en la dirección del flujo, del estímulo a la salida. Es la lámina donde Cajal formula la polarización dinámica.",
+   "source": "Santiago Ramón y Cajal, dominio público, Wikimedia Commons.",
+   "width": 1010,
+   "height": 861
+  }
+ ]
+}

@@ -2,12 +2,32 @@
  "figures": [
   {
    "number": "1",
+   "image": "01-tipos-neuronas.jpg",
+   "section": "Una célula polarizada: soma, dendritas y axón",
+   "after_text": "Reconocer una neurona exige más que su forma",
+   "caption": "Los tres papeles de una neurona en el circuito: la aferente lleva la señal desde el receptor hasta el centro, la interneurona la procesa dentro del sistema nervioso central y la eferente la conduce hasta el órgano efector, músculo o glándula.",
+   "source": "Apuntes de clase, figura 5.",
+   "width": 944,
+   "height": 832
+  },
+  {
+   "number": "2",
    "image": "01-neurona-cultivo.jpg",
    "section": "Una célula polarizada: soma, dendritas y axón",
    "caption": "Neurona en cultivo vista con contraste de fases: el soma, el axón y las prolongaciones dendríticas ya están definidos. La barra de escala mide 20 µm.",
    "source": "Apuntes de clase, figura 4.",
    "width": 402,
    "height": 426
+  },
+  {
+   "number": "3",
+   "image": "01-tipos-glia.jpg",
+   "section": "La glía: andamio, vaina y acoplamiento",
+   "after_text": "El tejido nervioso no es solo neuronas",
+   "caption": "Tipos de glía. En el sistema nervioso central, ependimarias, oligodendrocitos, astrocitos y microglía; en el periférico, células satélite y células de Schwann. Cada una cumple una función distinta en el sostén, la mielinización o la defensa.",
+   "source": "Apuntes de clase, figura 7.",
+   "width": 800,
+   "height": 630
   }
  ]
 }
