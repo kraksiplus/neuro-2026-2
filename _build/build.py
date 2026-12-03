@@ -73,8 +73,8 @@ def load_figures(page_id: str) -> dict:
     return {"figures": []}
 
 
-def figure_anchor(number: str) -> str:
-    return "fig-" + number.replace(".", "-")
+def figure_anchor(page_id: str, number: str) -> str:
+    return f"fig-{page_id}-{number.replace('.', '-')}"
 
 
 def find_anchor_html(fragment: str, anchor: str) -> int | None:
@@ -94,9 +94,9 @@ def find_anchor_html(fragment: str, anchor: str) -> int | None:
     return positions[start] if start != -1 else None
 
 
-def figure_html(fig: dict) -> str:
+def figure_html(fig: dict, page_id: str) -> str:
     num = fig["number"]
-    fid = figure_anchor(num)
+    fid = figure_anchor(page_id, num)
     img = "assets/fig/" + fig["image"]
     caption_html = inline(fig["caption"])
     source = fig.get("source", "")
@@ -113,8 +113,8 @@ def figure_html(fig: dict) -> str:
 </figure>"""
 
 
-def insert_figure(section: str, fig: dict) -> tuple[str, bool]:
-    block = figure_html(fig)
+def insert_figure(section: str, fig: dict, page_id: str) -> tuple[str, bool]:
+    block = figure_html(fig, page_id)
     anchor = (fig.get("after_text") or "").strip()
     if not anchor:
         return section.replace("</section>", block + "\n</section>"), True
@@ -141,12 +141,12 @@ def insert_figure(section: str, fig: dict) -> tuple[str, bool]:
     return section[:pos] + "\n" + block + section[pos:], True
 
 
-def atlas_html(figures: list) -> str:
+def atlas_html(figures: list, page_id: str) -> str:
     if not figures:
         return ""
     items = []
     for fig in figures:
-        fid = figure_anchor(fig["number"])
+        fid = figure_anchor(page_id, fig["number"])
         img = "assets/fig/" + fig["image"]
         items.append(
             f'<a class="fig-thumb" href="#{fid}" aria-label="Figura {fig["number"]}">'
@@ -283,13 +283,15 @@ def build_body(page: dict) -> tuple[str, dict]:
         if target is None:
             print(f"AVISO {page['id']}: figura {fig['number']} sin sección")
             continue
-        sections[target], ok = insert_figure(sections[target], fig)
+        sections[target], ok = insert_figure(sections[target], fig, page["id"])
         if not ok:
             print(f"AVISO {page['id']}: figura {fig['number']} sin ancla, al final de la sección")
         inserted.append(fig)
 
     joined = "".join(sections)
-    body_html = alcance_html(page) + essential_frag + joined + atlas_html(inserted)
+    body_html = (
+        alcance_html(page) + essential_frag + joined + atlas_html(inserted, page["id"])
+    )
     stats = {
         "words": words,
         "cites": len(re.findall(r'<span class="cite">', body_html)),
@@ -502,6 +504,7 @@ def index_page() -> str:
     <li>Purves, <em>Neurociencia</em>, edición en español: capítulos 3, 4, 22 y 23.</li>
     <li>Zeise (ed.), <em>Neurociencia para la psicología y otras áreas</em>: capítulos 2, 4 y 7.</li>
     <li>Apuntes de clase de Neurociencias Aplicadas a la Medicina (56 páginas) y seminario de Cajal.</li>
+    <li>Kandel, <em>Principles of Neural Science</em>, 6.ª ed.: caps. 8 a 10 y 45, y Langman, <em>Medical Embryology</em>, 15.ª ed.: gastrulación, neurulación y cierre del tubo.</li>
     <li>Gross, <em>Joseph Altman and adult neurogenesis</em>; Kelly et al., <em>Sci. Adv.</em> 2026; viñetas clínicas de Kandel.</li>
     <li>No se publican los PDF originales ni el OCR crudo; solo el HTML de estudio.</li>
     <li>Material docente, no una recomendación clínica.</li>
@@ -537,7 +540,7 @@ def credits_page() -> None:
         for fig in load_figures(page["id"]).get("figures", []):
             items.append((page, fig))
     rows = "".join(
-        f'<tr id="{figure_anchor(fig["number"])}"><td><a href="{page["file"]}#{figure_anchor(fig["number"])}">'
+        f'<tr id="{figure_anchor(page["id"], fig["number"])}"><td><a href="{page["file"]}#{figure_anchor(page["id"], fig["number"])}">'
         f'Figura {html.escape(fig["number"])}</a></td><td>{html.escape(page["title"])}</td>'
         f'<td>{fig.get("source", "")}</td></tr>'
         for page, fig in items
@@ -549,7 +552,7 @@ def credits_page() -> None:
     <p class="lede">Cada figura de las guías, con su fuente y su página. La titularidad corresponde a los autores y editoriales de las obras citadas.</p>
     <div class="meta-grid">
       <div><span>Figuras</span><strong>{len(items)}</strong></div>
-      <div><span>Fuentes</span><strong>Purves · apuntes de clase · artículos</strong></div>
+      <div><span>Fuentes</span><strong>Purves · Kandel · Langman · apuntes</strong></div>
       <div><span>Uso</span><strong>Educativo, sin fines comerciales</strong></div>
     </div>
     <div class="hero-actions">

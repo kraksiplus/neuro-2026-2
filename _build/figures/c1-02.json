@@ -2,6 +2,46 @@
  "figures": [
   {
    "number": "1",
+   "image": "02-gastrulacion-kandel.jpg",
+   "section": "Gastrulación, notocorda y cierre del tubo",
+   "after_text": "Comienza como la invaginación local de un subconjunto de células",
+   "caption": "Gastrulación en cuatro etapas: oocito, mórula, blástula y gástrula. En la gástrula ya se distinguen ectodermo, mesodermo y endodermo, las tres capas germinales de las que derivan todos los tejidos.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 45-1A.",
+   "width": 1800,
+   "height": 593
+  },
+  {
+   "number": "2",
+   "image": "02-neurulacion-kandel.jpg",
+   "section": "Gastrulación, notocorda y cierre del tubo",
+   "after_text": "El ectodermo inmediatamente sobre la notocorda es el neuroectodermo",
+   "caption": "Neurulación en cuatro cortes: la placa neural se pliega en surco y se cierra en tubo. La cresta neural queda en el borde dorsal, la notocorda en la línea media y las somitas en el mesodermo paraxial. Cada esquema va acompañado de su micrografía electrónica (rótulos en inglés, como en el original).",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), figs. 45-1B a 45-1E.",
+   "width": 1443,
+   "height": 1800
+  },
+  {
+   "number": "3",
+   "image": "02-cierre-tubo-langman.jpg",
+   "section": "Gastrulación, notocorda y cierre del tubo",
+   "after_text": "El cierre sigue cuatro hitos.",
+   "caption": "Cierre del tubo en el embrión humano: al día 22 se cierra el neuroporo craneal y al día 23 el caudal. Se ven las vesículas encefálicas incipientes, la placoda ótica, el relieve cardíaco y las somitas.",
+   "source": "Langman, <em>Medical Embryology</em>, 15.ª ed. (2024), láminas de los días 22 y 23.",
+   "width": 953,
+   "height": 773
+  },
+  {
+   "number": "4",
+   "image": "02-flexuras-langman.jpg",
+   "section": "Flexuras, rombómeros y el código de posición",
+   "after_text": "Cerrado el tubo, el extremo anterior se dobla",
+   "caption": "Embriones de 25 y 28 días: flexuras cefálica y cervical, neuroporos anterior y posterior, placodas del cristalino y ótica, arcos faríngeos y esbozos de las extremidades. La forma de bastón del inicio se convierte en la curvatura cefálica definitiva.",
+   "source": "Langman, <em>Medical Embryology</em>, 15.ª ed. (2024), láminas de los días 25 y 28.",
+   "width": 1122,
+   "height": 676
+  },
+  {
+   "number": "5",
    "image": "02-linaje-neural.jpg",
    "section": "Cresta neural y placodas",
    "caption": "Linaje de las células del sistema nervioso: lo derivado del tubo neural (neuronas del sistema nervioso central, ependimarias, oligodendrocitos y astrocitos) y lo derivado de la cresta neural (neuronas sensitivas y autonómicas, células cromafines, melanocitos, células de Schwann y satélite, piamadre, aracnoides y microglía).",
@@ -10,7 +50,7 @@
    "height": 750
   },
   {
-   "number": "2",
+   "number": "6",
    "image": "02-migracion-cresta.jpg",
    "section": "Cresta neural y placodas",
    "caption": "Migración de células de la cresta neural en el embrión de pollo: inyección en estadio HH11, cultivo hasta HH18, reconstrucción tridimensional y registro en tiempo real a las 4, 7 y 10 horas.",

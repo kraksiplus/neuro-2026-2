@@ -32,6 +32,8 @@ La hoja de estilo completa está en `_build/ESTILO.md`.
 ## Fuentes
 
 - Purves, *Neurociencia*, edición en español: caps. 3, 4, 22 y 23.
+- Kandel et al., *Principles of Neural Science*, 6.ª ed.: caps. 8 a 10 y 45, para las figuras de membrana, potencial de acción y desarrollo.
+- Langman, *Medical Embryology*, 15.ª ed.: gastrulación, neurulación y cierre del tubo.
 - Zeise (ed.), *Neurociencia para la psicología y otras áreas*: caps. 2, 4 y 7.
 - Apuntes de clase de Neurociencias Aplicadas a la Medicina (56 páginas).
 - Gross, *Joseph Altman and adult neurogenesis*; Kelly et al., *Sci. Adv.* 2026.
@@ -53,6 +55,7 @@ _build/             Plantilla, estilos, manifiesto, generador y QA
 Para regenerar el HTML:
 
 ```bash
+python3 _build/make_figures.py   # recorta las figuras de Kandel, Langman y Purves
 python3 _build/build.py
 python3 _build/qa.py
 ```

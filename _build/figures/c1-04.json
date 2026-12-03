@@ -1,0 +1,54 @@
+{
+ "figures": [
+  {
+   "number": "1",
+   "image": "04-nernst-goldman-kandel.jpg",
+   "section": "Nernst y Goldman: la aritmética del voltaje",
+   "after_text": "La célula tiene cuatro baterías",
+   "caption": "El potencial de reposo depende de qué canales están abiertos. Con solo canales de K⁺ la membrana queda en E_K; al sumar canales de Na⁺ entra corriente y el voltaje sube; el estado estacionario llega cuando la entrada de Na⁺ iguala la salida de K⁺, en un valor intermedio entre E_K y E_Na (rótulos en inglés, como en el original).",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 9-4.",
+   "width": 1356,
+   "height": 1800
+  },
+  {
+   "number": "2",
+   "image": "04-canal-sodio-estados-kandel.jpg",
+   "section": "Canales iónicos: poros con compuerta",
+   "after_text": "La activación es la apertura",
+   "caption": "El canal de Na⁺ dependiente de voltaje en sus tres estados: en reposo la compuerta está cerrada, la despolarización la abre y el asa de inactivación la bloquea con la membrana todavía despolarizada. La estructura muestra los cuatro dominios con sus segmentos S4, que llevan la carga de la compuerta.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 10-10.",
+   "width": 1800,
+   "height": 1572
+  },
+  {
+   "number": "3",
+   "image": "04-potencial-accion-kandel.jpg",
+   "section": "El potencial de acción: todo o nada",
+   "after_text": "Hodgkin y Huxley demostraron en los años cincuenta",
+   "caption": "El potencial de acción y las dos conductancias que lo generan: la de Na⁺ sube rápido y se inactiva, la de K⁺ sube más tarde y se mantiene. De esa diferencia de tiempos resultan el pico y la repolarización.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 10-7.",
+   "width": 1708,
+   "height": 1208
+  },
+  {
+   "number": "4",
+   "image": "04-saltatorio-kandel.jpg",
+   "section": "Propagación: del cable con fugas a la conducción saltatoria",
+   "after_text": "Los vertebrados cubren el axón con glía",
+   "caption": "Conducción saltatoria. Arriba, el axón normal: la corriente salta de nodo en nodo por el internodo aislado y el gráfico de tiempo frente a distancia muestra los escalones de la regeneración. Abajo, el axón desmielinizado pierde la ventaja: la capacitancia sube y la constante de longitud se acorta hasta enlentecer o bloquear la conducción.",
+   "source": "Kandel et al., <em>Principles of Neural Science</em>, 6.ª ed. (2021), fig. 9-13.",
+   "width": 1095,
+   "height": 1800
+  },
+  {
+   "number": "5",
+   "image": "04-canalopatias-purves.jpg",
+   "section": "Cuando falla el canal o la vaina",
+   "after_text": "Las canalopatías son enfermedades genéticas",
+   "caption": "Tres canalopatías en registro: corriente de Na⁺ aumentada y sostenida en la eritromelalgia hereditaria (SCN9A), descarga repetitiva de potenciales de acción con la misma mutación, y pérdida de la corriente de Ca²⁺ en la disfunción del nodo sinoauricular con sordera (CACNA1D).",
+   "source": "Purves, <em>Neurociencia</em>, p. 83.",
+   "width": 1310,
+   "height": 375
+  }
+ ]
+}
